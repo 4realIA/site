@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>TaxPeek · Owe or Refund? Tax Estimator</title>
-  <meta name="description" content="TaxPeek is a free iPhone app that estimates your federal income tax, Social Security and Medicare, and whether you'll owe or get a refund. No account, and nothing leaves your phone.">
+  <meta name="description" content="TaxPeek is a free iPhone app that estimates your federal income tax, Social Security, Medicare and self-employment tax for a W-2 job and a side business, and whether you'll owe or get a refund. No account, and nothing leaves your phone.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
@@ -41,7 +41,7 @@
       <div class="wrap">
         <p class="eyebrow">TaxPeek · iPhone · Coming soon to the App Store</p>
         <h1>Owe or refund? Know before you file.</h1>
-        <p class="lede">TaxPeek estimates your federal income tax, Social Security and Medicare from your salary and pay stub, then tells you whether you're on track for a refund or a bill in April. It's free, there's no account, and nothing you enter leaves your phone.</p>
+        <p class="lede">TaxPeek estimates your federal income tax, Social Security and Medicare from your salary and pay stub, plus self-employment tax on side income, then tells you whether you're on track for a refund or a bill in April. It's free, there's no account, and nothing you enter leaves your phone.</p>
         <p class="hero-cta">
           <a class="button" href="#support">Get help</a>
           <a class="button button-hero-quiet" href="taxpeek-privacy.html">Privacy policy</a>
@@ -63,7 +63,15 @@
           </article>
           <article class="card">
             <h3>401(k), HSA and giving</h3>
-            <p>Traditional and Roth 401(k) as dollars or a percent of pay, HSA contributions through payroll or on your own, and charitable gifts under the 2026 rules. It takes the standard deduction or itemizes, whichever saves you more.</p>
+            <p>Traditional and Roth 401(k) as dollars or a percent of pay, HSA contributions through payroll or on your own, and charitable gifts under the rules that began in 2026. It takes the standard deduction or itemizes, whichever saves you more.</p>
+          </article>
+          <article class="card">
+            <h3>Side business (1099)</h3>
+            <p>Add freelance or consulting income alongside your W-2 job: business expenses, a solo 401(k) or SEP-IRA with your maximum shown, self-employed health insurance and quarterly estimated payments. Self-employment tax accounts for the Social Security your salary already paid.</p>
+          </article>
+          <article class="card">
+            <h3>What each income adds</h3>
+            <p>See how much tax your W-2 job and your side business each add, split into income tax and payroll or self-employment tax. Change a deduction at one and watch its share move.</p>
           </article>
           <article class="card">
             <h3>Child Tax Credit and FICA</h3>
@@ -77,8 +85,8 @@
       <div class="wrap two-col">
         <div>
           <h2>What it covers</h2>
-          <p>TaxPeek uses the IRS and Social Security figures for the 2026 tax year: brackets, standard deductions, contribution limits and credit amounts. When a new tax year's numbers are published, an app update adds them.</p>
-          <p>It's built for W-2 wages. It doesn't yet include state income tax, self-employment or 1099 income, investment income, the Earned Income Tax Credit, education credits or the alternative minimum tax. If those apply to you, treat the result as a partial picture.</p>
+          <p>TaxPeek uses the IRS and Social Security figures for the 2026 and 2027 tax years: brackets, standard deductions, contribution limits, credit amounts and the Social Security wage cap. When a new tax year's numbers are published, an app update adds them.</p>
+          <p>It covers W-2 wages and a side business run as a sole proprietor (the kind reported on Schedule C), including the 20% qualified business income deduction. It doesn't include state income tax, investment income, S-corporation or partnership income, the Earned Income Tax Credit, education credits or the alternative minimum tax. If those apply to you, treat the result as a partial picture.</p>
           <p>TaxPeek gives an estimate, not tax advice. Your actual tax is figured on your return. For decisions with real money at stake, check with a tax professional.</p>
         </div>
         <div class="panel">
@@ -105,6 +113,15 @@
 
         <h3>Why doesn't it match my tax software?</h3>
         <p>Tax software works from your final W-2s and everything else on your return. TaxPeek projects the rest of the year from today, and leaves out the items listed under "What it covers." Small differences from rounding and the timing of your last paychecks are normal.</p>
+
+        <h3>How is my side business taxed?</h3>
+        <p>Profit from 1099 work (income minus business expenses) is taxed twice over: income tax at your top bracket, and self-employment tax of 15.3% on 92.35% of the profit, which is the Social Security and Medicare an employer would otherwise split with you. If your W-2 salary already reached the Social Security cap, only the 2.9% Medicare part applies. Half of the self-employment tax, retirement contributions and, if you can't join a W-2 health plan, your health insurance premiums lower your income tax.</p>
+
+        <h3>What does "What each income adds" mean?</h3>
+        <p>For each job or business, TaxPeek works out your taxes again without that income and shows the difference. That's the real cost of the income on top of everything else, so a side business usually shows a higher rate than your salary. The lines don't add up exactly to your total, because each one is measured at the top of your brackets.</p>
+
+        <h3>Do I need to make estimated payments?</h3>
+        <p>Usually, if you'll owe $1,000 or more when you file, or the IRS may charge an underpayment penalty. You can pay quarterly, or raise the withholding at your W-2 job to cover the side income. Enter what you've paid under <strong>Estimated tax payments</strong>, and TaxPeek includes it in your refund or amount owed.</p>
 
         <h3>Which filing status should I pick?</h3>
         <p>Most married couples file jointly. Head of household is for unmarried people who pay more than half the cost of keeping up a home for a qualifying person, such as a child. Qualifying surviving spouse applies only for the two years after the year your spouse died, and only if you have a dependent child. The IRS <a href="https://www.irs.gov/help/ita/what-is-my-filing-status" rel="noopener">Interactive Tax Assistant</a> can help you decide.</p>
