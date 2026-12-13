@@ -3,7 +3,9 @@
 Andy Anton's site, published by DMD4Life Tech LLC. Plain HTML and CSS, no build step, served by GitHub Pages.
 
 - `index.html` – the page
-- `styles.css` – all styling (light and dark follow the system setting)
+- `styles.css` – all styling: black, silver and gold to match the business card; the header, hero and footer stay dark, the rest follows the system light/dark setting
+- `fonts/` – self-hosted Cormorant Garamond (headings) under the SIL Open Font License (`fonts/OFL.txt`)
+- `favicon.svg` – the mountain shield; the same shield is inlined in each page's header and footer
 - `CNAME` – the custom domain; change this one line to move to a new domain
 - `privacy.html` – what the site and each app collect and connect to; update it (and its date) when an app starts talking to something new
 - `taxpeek.html` – TaxPeek app page; its `#support` section is the App Store Support URL
