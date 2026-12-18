@@ -229,6 +229,8 @@ p { margin: 0 0 16px; }
   color: var(--muted); padding: 2px 8px; border-radius: 6px; border: 1px solid var(--line);
 }
 .badge-dev { color: var(--lime); border-color: currentColor; }
+/* An app still being tested: dashed outline in the work-in-progress colour */
+.card-wip { border-style: dashed; border-color: var(--lime); border-top: 3px dashed var(--lime); }
 .card p { color: var(--muted); }
 .card .links { margin-top: auto; margin-bottom: 0; padding-top: 4px; font-weight: 600; display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .card .links a::after { content: " →"; }
