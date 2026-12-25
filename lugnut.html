@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Lugnut · Car Maintenance Log</title>
-  <meta name="description" content="Lugnut is an iPhone app that keeps your cars' service history, receipts and costs, and reminds you when the next oil change, tire rotation or renewal is due. No account, no ads, backed up to your own iCloud.">
+  <meta name="description" content="Lugnut is an iPhone app that keeps your cars' service history, receipts, gas mileage and costs, and reminds you when the next oil change, tire rotation or renewal is due. Free, no account, no ads, backed up to your own iCloud.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="styles.css">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Lugnut · Car Maintenance Log">
-  <meta property="og:description" content="An iPhone app for your cars' service history and reminders. No account, no ads, backed up to your own iCloud.">
+  <meta property="og:description" content="A free iPhone app for your cars' service history, reminders and gas mileage. No account, no ads, backed up to your own iCloud.">
   <meta property="og:url" content="https://dmd4life.tech/lugnut.html">
   <meta property="og:image" content="https://dmd4life.tech/og.png">
 </head>
@@ -39,11 +39,12 @@
   <main id="main">
     <section class="hero">
       <div class="wrap">
-        <p class="eyebrow">Lugnut · iPhone · Coming soon to the App Store</p>
+        <p class="eyebrow">Lugnut · iPhone · Free on the App Store</p>
         <h1>Every oil change, tire and receipt, in one place.</h1>
-        <p class="lede">Lugnut keeps the service history for each of your cars and reminds you when the next oil change, tire rotation or inspection is due, by miles or by date, whichever comes first. There's no account and no ads, and your records are backed up to your own iCloud.</p>
+        <p class="lede">Lugnut keeps the service history for each of your cars and reminds you when the next oil change, tire rotation or inspection is due, by miles or by date, whichever comes first. It tracks your gas and MPG too. It's free, there's no account and no ads, and your records are backed up to your own iCloud.</p>
         <p class="hero-cta">
-          <a class="button" href="#support">Get help</a>
+          <a class="button" href="https://apps.apple.com/app/id6848940564" rel="noopener">Get it on the App Store</a>
+          <a class="button button-hero-quiet" href="#support">Get help</a>
           <a class="button button-hero-quiet" href="lugnut-privacy.html">Privacy policy</a>
         </p>
       </div>
@@ -67,15 +68,31 @@
           </article>
           <article class="card">
             <h3>Know what's coming up</h3>
-            <p>Each car shows what's due next and what's overdue. Start from common intervals, such as an oil change every 5,000 miles or 6 months, and change them to match your owner's manual.</p>
+            <p>Each car shows what's due next and what's overdue. Start from common intervals, such as an oil change every 5,000 miles or 6 months, and change them to match your owner's manual. If the shop's sticker says when the next one is due, enter that mileage or date instead.</p>
           </article>
           <article class="card">
             <h3>Reminders</h3>
-            <p>A notification at 9 AM a week before a service is due and on the day, and two weeks before your insurance or registration renews. Keep the odometer up to date and mileage reminders stay accurate.</p>
+            <p>A notification at 9 AM a week before a service is due and on the day, and two weeks before your insurance or registration renews. Once a month Lugnut asks for the mileage, and you can type it right in the notification, so mileage reminders stay accurate.</p>
+          </article>
+          <article class="card">
+            <h3>Gas and MPG</h3>
+            <p>Log a fill-up with the mileage and gallons, and see the MPG for that tank, your overall MPG and a chart over time. Enter the price per gallon or the total and Lugnut works out the other. Add the station and a photo of the receipt if you like.</p>
           </article>
           <article class="card">
             <h3>See what you spend</h3>
-            <p>Costs by year, by service and by car, so you know what each car really costs to keep on the road.</p>
+            <p>Costs by year, by service and by car, with gas shown on its own, so you know what each car really costs to keep on the road.</p>
+          </article>
+          <article class="card">
+            <h3>Sell or archive a car</h3>
+            <p>Record the sale price, date, mileage and notes. The car moves to Sold &amp; Archived, its reminders stop and its full history stays. Archive a car you no longer drive the same way, and move either one back to your garage anytime.</p>
+          </article>
+          <article class="card">
+            <h3>A service history to hand over</h3>
+            <p>Turn a car's records into a PDF with every service and its receipts, for a buyer or a warranty claim. If the next owner uses Lugnut too, send them a file that adds the car to their garage.</p>
+          </article>
+          <article class="card">
+            <h3>A backup you control</h3>
+            <p>Export every car, service, fill-up, receipt and reminder setting to one file, and import it whenever you need it. Importing only adds what's missing. It never deletes or replaces your records.</p>
           </article>
         </div>
       </div>
@@ -98,7 +115,7 @@
           </ul>
           <p><a href="lugnut-privacy.html">Read the Lugnut privacy policy</a></p>
           <h3>Requires</h3>
-          <p>iPhone with iOS 27.2 or later.</p>
+          <p>iPhone with iOS 17.6 or later. <a href="https://apps.apple.com/app/id6848940564" rel="noopener">Get Lugnut on the App Store</a>.</p>
         </div>
       </div>
     </section>
@@ -114,10 +131,16 @@
         <p>The lookup needs an internet connection, and it only knows vehicles sold in the U.S. Check that every character is right (VINs never use the letters I, O or Q). If it still doesn't work, the VIN is saved anyway, and you can type in the year, make and model yourself.</p>
 
         <h3>How do reminders work?</h3>
-        <p>After you log a service, such as an oil change, Lugnut works out when the next one is due from its interval: so many miles or so many months, whichever comes first. Change the intervals under <strong>More → Reminder Settings</strong> on each car. The starting intervals are general guidelines, so check your owner's manual.</p>
+        <p>After you log a service, such as an oil change, Lugnut works out when the next one is due from its interval: so many miles or so many months, whichever comes first. Change the intervals under <strong>More → Reminder Settings</strong> on each car. The starting intervals are general guidelines, so check your owner's manual. To use the mileage or date from an oil change sticker, tap the service there and fill in <strong>Next due</strong>.</p>
 
         <h3>I'm not getting notifications.</h3>
-        <p>Open the Settings app, tap <strong>Apps → Lugnut → Notifications</strong> and turn on <strong>Allow Notifications</strong>. Reminders arrive at 9 AM, a week before a service is due and again on the day, and two weeks before a renewal and on the day. Mileage reminders depend on your odometer reading, so tap <strong>Update Odometer</strong> on the car now and then.</p>
+        <p>Open the Settings app, tap <strong>Apps → Lugnut → Notifications</strong> and turn on <strong>Allow Notifications</strong>. Reminders arrive at 9 AM, a week before a service is due and again on the day, and two weeks before a renewal and on the day. Mileage reminders depend on your odometer reading, so answer the monthly mileage check-in or tap <strong>Update Odometer</strong> on the car now and then. Sold and archived cars don't send reminders.</p>
+
+        <h3>Can I turn off the monthly mileage check-in?</h3>
+        <p>Yes. Open a car, choose <strong>More → Reminder Settings</strong> and turn off <strong>Monthly odometer check-in</strong>. The switch covers all your cars on that iPhone.</p>
+
+        <h3>Why isn't my MPG showing?</h3>
+        <p>MPG is measured from one full tank to the next, so it appears after your second full fill-up. If you only added a little gas, turn off <strong>Filled the tank</strong>. If you forgot to log a fill-up, turn on <strong>Missed logging a fill-up before this one</strong> on the next one, and Lugnut starts counting again from there.</p>
 
         <h3>Are my records backed up?</h3>
         <p>Yes, to your own iCloud, as long as your iPhone is signed in to iCloud. If it isn't, Lugnut shows a note at the top of your garage. Sign in under <strong>Settings → your name</strong>, and Lugnut backs up everything you've entered.</p>
@@ -125,8 +148,14 @@
         <h3>I got a new iPhone. Where are my cars?</h3>
         <p>Sign in with the same Apple Account, install Lugnut and open it. Your cars and records come down from iCloud, usually within a minute or two. Keep the app open on Wi-Fi if you have many receipt photos.</p>
 
+        <h3>How do I save my own copy or move my records?</h3>
+        <p>In your garage, tap <strong>⋯ → Export Backup</strong> and save the file, with or without photos. To bring it back, tap <strong>⋯ → Import Backup</strong> and choose the file. Anything already in Lugnut is skipped, so importing the same file twice is safe.</p>
+
+        <h3>I sold my car. What should I do with it?</h3>
+        <p>Open the car and choose <strong>More → Sell This Car</strong>. It moves to <strong>Sold &amp; Archived</strong> at the bottom of your garage, with its history. To give the buyer the records, choose <strong>More → Export This Car</strong> for a PDF or a Lugnut file. The sale price and the notes about the sale are left out of both.</p>
+
         <h3>How do I delete a car?</h3>
-        <p>Swipe left on the car in your garage and tap <strong>Delete</strong>, or open the car and choose <strong>More → Delete Car</strong>. This removes the car and its whole service history from your iPhone and your iCloud, and it can't be undone.</p>
+        <p>Swipe left on the car in your garage and tap <strong>Delete</strong>, or open the car and choose <strong>More → Delete Car</strong>. This removes the car and its whole service history from your iPhone and your iCloud, and it can't be undone. To keep the records of a car you no longer drive, choose <strong>Archive</strong> instead.</p>
 
         <h3>Contact</h3>
         <p>Email for help, bug reports or ideas. I read every message and usually reply within two business days. Please include your iPhone model and iOS version.</p>
