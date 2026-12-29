@@ -237,6 +237,17 @@ p { margin: 0 0 16px; }
 .card .fine { font-size: 13px; margin: 12px 0 0; }
 .card > h3 { font-family: var(--serif); font-weight: 700; font-size: 23px; margin-bottom: 10px; }
 
+.card-wide { grid-column: 1 / -1; }
+
+/* Daily news page */
+.news .updated { font-weight: 600; color: var(--text); }
+.prose .news-list { list-style: none; padding: 0; }
+.prose .news-list li { padding: 16px 0; margin: 0; border-bottom: 1px solid var(--line); }
+.prose .news-list h3 { margin: 0 0 6px; line-height: 1.4; }
+.prose .news-list p { margin-bottom: 6px; }
+.news .meta { font-size: 14px; }
+.badge-alert { color: var(--accent); border-color: currentColor; margin-left: 6px; white-space: nowrap; }
+
 /* Hero calls to action */
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0; }
 
