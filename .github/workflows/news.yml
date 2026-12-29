@@ -2,7 +2,12 @@ name: Daily news
 
 on:
   schedule:
+    # GitHub can delay or skip scheduled runs, so later ones act as backups.
+    # They stop early if the page was already updated today.
     - cron: "17 11 * * *"   # 5:17 a.m. Central in winter, 6:17 a.m. in summer
+    - cron: "43 12 * * *"   # 6:43 / 7:43
+    - cron: "26 14 * * *"   # 8:26 / 9:26
+    - cron: "38 17 * * *"   # 11:38 / 12:38
   workflow_dispatch:
   pull_request:
     paths: ["tools/**", ".github/workflows/news.yml", "news.html"]
@@ -10,7 +15,7 @@ on:
 permissions: {}
 
 concurrency:
-  group: news-${{ github.event_name }}
+  group: news-${{ github.event_name == 'pull_request' && github.ref || 'publish' }}
   cancel-in-progress: false
 
 jobs:
@@ -37,9 +42,22 @@ jobs:
       pages: write      # ask GitHub Pages to publish it
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - run: python3 -m unittest discover -s tools
-      - run: python3 tools/build_news.py
+        with:
+          ref: main   # a queued run must see the commit the previous run just made
+      - name: Check whether today's update is already done
+        id: today
+        run: |
+          today="$(TZ=America/Chicago date '+%B %-d, %Y')"
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && grep -qF "Updated $today at" news.html; then
+            echo "Already updated today."
+            echo "done=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.today.outputs.done != 'yes'
+        run: python3 -m unittest discover -s tools
+      - if: steps.today.outputs.done != 'yes'
+        run: python3 tools/build_news.py
       - name: Commit and publish
+        if: steps.today.outputs.done != 'yes'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
