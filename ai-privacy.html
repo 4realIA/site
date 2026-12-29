@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>AI Privacy Hardening Guide · DMD4Life</title>
+  <meta name="description" content="Settings that limit how ChatGPT, Claude, Copilot, Gemini, Grok and Meta AI use your chats. For personal accounts, checked against each company's own documentation.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="ai-privacy.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./" aria-label="DMD4Life, Andy Anton, home">
+        <svg class="shield" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><linearGradient id="hss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#b8b8b8"/><stop offset="1" stop-color="#7a7a7a"/></linearGradient><linearGradient id="hsm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9c9c9c"/></linearGradient><clipPath id="hsc"><path d="M16 3.6 27 7v8c0 6.6-4.6 11.2-11 13.6C9.6 26.2 5 21.6 5 15V7Z"/></clipPath></defs><path d="M16 1.5 29 5.5V15c0 7.8-5.6 13.2-13 15.8C8.6 28.2 3 22.8 3 15V5.5Z" fill="#141416" stroke="url(#hss)" stroke-width="2" stroke-linejoin="round"/><g clip-path="url(#hsc)"><path d="M4 23.5 11 14.8l2 2 3.6-7.6 4.6 6.6 1.6-1.3 5.6 9Z" fill="url(#hsm)"/><path d="M16.6 9.2 21.2 15.8l1.6-1.3 5.6 9H17.4l1.2-7.2Z" fill="#000" opacity=".28"/><path d="M5 25h22" stroke="#6b6b6b" stroke-width=".6" opacity=".7"/></g></svg>
+        <span class="wordmark">DMD<span class="four">4</span>LIFE</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="./#services">Services</a>
+        <a href="./#about">About</a>
+        <a href="./#apps">Apps</a>
+        <a href="./#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="wrap prose guide">
+      <p class="print-brand">DMD<span>4</span>LIFE</p>
+      <p class="eyebrow-muted">Personal accounts · Checked December 28, 2026</p>
+      <h1>AI Privacy Hardening Guide</h1>
+      <p>Six widely used AI assistants, and the settings that limit what each one does with your chats. Start with the ones you use.</p>
+      <p class="screen-only"><a class="button" href="ai-privacy-guide.pdf" download>Download the PDF</a></p>
+      <p class="print-only">Settings change. The current version is at <a href="https://dmd4life.tech/ai-privacy.html">dmd4life.tech/ai-privacy.html</a>.</p>
+
+      <div class="callout">
+        <h2>What these settings can't do</h2>
+        <p>They limit training and shorten how long some data is kept. Your words still go to the company's servers, and most services can keep them longer for safety or legal reasons. If something would hurt you in a breach, don't paste it.</p>
+        <p><strong>Work or school account?</strong> This guide isn't for those. Your organization controls the settings, and the terms are different. Don't put work or client information in a personal account unless your employer allows it.</p>
+      </div>
+
+      <h2>At a glance</h2>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Comparison of six AI assistants">
+      <table>
+        <thead><tr><th scope="col">Assistant</th><th scope="col">Stop training</th><th scope="col">Private mode</th><th scope="col">Watch for</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">ChatGPT</th><td>Data controls → Improve the model for everyone</td><td>Temporary Chat, up to 30 days</td><td>Ads on Free and Go</td></tr>
+          <tr><th scope="row">Claude</th><td>Privacy → Help Improve our AI models</td><td>Incognito, 30 days</td><td>Flagged chats are an exception</td></tr>
+          <tr><th scope="row">Copilot</th><td>Updated app: not needed. Older: two switches</td><td>None found</td><td>Which version you have</td></tr>
+          <tr><th scope="row">Gemini</th><td>Gemini History → Chat content</td><td>Temporary chat, about 2 months</td><td>Reviewed chats kept up to 3 years</td></tr>
+          <tr><th scope="row">Grok</th><td>Data Controls → Improve the model</td><td>Private Chat, 30 days</td><td>X has a separate setting</td></tr>
+          <tr><th scope="row">Meta AI</th><td>No switch in the US</td><td>Incognito, not saved</td><td>Chats can shape your ads</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Do these for every assistant</h2>
+      <ul>
+        <li><strong>Leave out what you can't take back.</strong> That means Social Security and account numbers, passwords, medical records, and other people's private details.</li>
+        <li><strong>Skip the thumbs up and down on private chats.</strong> With ChatGPT, Claude and Grok, a rated chat can be used for training even if you opted out.</li>
+        <li><strong>Use the private mode for one-off sensitive questions,</strong> and delete old chats you don't need.</li>
+        <li><strong>Review memory.</strong> Many assistants keep facts about you separately from your chats.</li>
+        <li><strong>Disconnect what you don't use.</strong> Email, file and calendar connections, browser extensions and agents can all see far more than a chat.</li>
+        <li><strong>Check your shared links.</strong> A shared chat can be opened by anyone who has the link. Remove old ones.</li>
+        <li><strong>Turn on two-step sign-in.</strong> Someone who gets into your account can read your whole history.</li>
+      </ul>
+
+      <section class="service" aria-labelledby="chatgpt">
+      <div class="keep">
+      <h2 id="chatgpt">ChatGPT</h2>
+      <p class="plans">OpenAI. Free, Go, Plus and Pro.</p>
+      <h3>Change this first</h3>
+      <ol>
+        <li>Open <strong>Settings → Data controls</strong>.</li>
+        <li>Turn off <strong>Improve the model for everyone</strong>.</li>
+      </ol>
+      <p>New conversations are no longer used for training. Your chat history still works.</p>
+      </div>
+      <h3>Then check</h3>
+      <ul>
+        <li><strong>Private mode:</strong> Temporary Chat stays out of your history, memory and training. OpenAI may keep a copy for up to 30 days for safety.</li>
+        <li><strong>Memory:</strong> deleting a saved memory isn't enough. Also delete the chat it came from, and any saved file or connected app that holds the same detail.</li>
+        <li><strong>Ads:</strong> Free and Go accounts may see ads. Turn off personalization in <strong>Settings → Ads controls</strong>.</li>
+        <li><strong>Codex:</strong> the same training switch applies, but <strong>Include environments</strong> in Codex settings is separate. Check both.</li>
+      </ul>
+      <p class="sources">Sources: <a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" rel="noopener">Data controls</a> · <a href="https://help.openai.com/en/articles/8590148-memory-in-chatgpt" rel="noopener">Memory</a> · <a href="https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt" rel="noopener">Ads</a></p>
+      </section>
+
+      <section class="service" aria-labelledby="claude">
+      <div class="keep">
+      <h2 id="claude">Claude</h2>
+      <p class="plans">Anthropic. Free, Pro, Max and Ultra, including Claude Code on those plans.</p>
+      <h3>Change this first</h3>
+      <ol>
+        <li>Open <strong>Settings → Privacy</strong>, or go to <a href="https://claude.ai/settings/data-privacy-controls" rel="noopener">claude.ai/settings/data-privacy-controls</a>.</li>
+        <li>Turn off <strong>Help Improve our AI models</strong>.</li>
+      </ol>
+      <p>This covers past and new chats. It can't remove data from training that has already started or finished.</p>
+      </div>
+      <h3>Then check</h3>
+      <ul>
+        <li><strong>Private mode:</strong> Incognito chats aren't used for training or saved to history or memory. They're kept for 30 days by default.</li>
+        <li><strong>Exception:</strong> chats flagged for safety review can still be used to train safety systems, and content that breaks the usage policy can be kept for up to 2 years.</li>
+        <li><strong>Ratings:</strong> a thumbs up or down stores that whole conversation for up to 5 years.</li>
+        <li><strong>Claude Code:</strong> session transcripts also sit on your own computer in plain text for 30 days by default. Protect that computer accordingly.</li>
+      </ul>
+      <p class="sources">Sources: <a href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings" rel="noopener">Training setting</a> · <a href="https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data" rel="noopener">Retention</a> · <a href="https://code.claude.com/docs/en/data-usage" rel="noopener">Claude Code</a></p>
+      </section>
+
+      <section class="service" aria-labelledby="copilot">
+      <div class="keep">
+      <h2 id="copilot">Copilot</h2>
+      <p class="plans">Microsoft. Personal Microsoft accounts.</p>
+      <h3>Change this first</h3>
+      <ol>
+        <li>Check which version you have. Microsoft released an updated Copilot app on August 18, 2026.</li>
+        <li><strong>Updated app:</strong> there's no training switch to find. Microsoft says prompts, responses and files aren't used to train foundation models.</li>
+        <li><strong>Older version:</strong> open your profile's <strong>Privacy</strong> page and turn off <strong>Training on conversation activity</strong> and <strong>Training on voice conversations</strong>. On a phone, it's under <strong>Account → Privacy</strong>.</li>
+      </ol>
+      <p>If you can see those two training switches, you have the older version. Turning them off covers future chats only.</p>
+      </div>
+      <h3>Then check</h3>
+      <ul>
+        <li><strong>Private mode:</strong> I found no temporary chat mode in Microsoft's privacy pages. Delete sensitive chats yourself.</li>
+        <li><strong>Memory:</strong> in the updated app, go to <strong>Settings → Personalization</strong>. Turning off <strong>Saved memories</strong> doesn't erase existing ones, so choose <strong>Manage → Delete all memories</strong> too.</li>
+        <li><strong>Ads:</strong> on the same screen, turn off <strong>Allow ads personalization</strong>.</li>
+        <li><strong>Older version:</strong> chats are kept for 18 months unless you delete them, and you can't opt out of human review.</li>
+      </ul>
+      <p class="sources">Sources: <a href="https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls" rel="noopener">Updated app controls</a> · <a href="https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history" rel="noopener">Activity history</a> · <a href="https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls" rel="noopener">Older version</a></p>
+      </section>
+
+      <section class="service" aria-labelledby="gemini">
+      <div class="keep">
+      <h2 id="gemini">Gemini</h2>
+      <p class="plans">Google. Personal Google accounts.</p>
+      <h3>Change this first</h3>
+      <ol>
+        <li>Open <a href="https://myactivity.google.com/product/gemini" rel="noopener">myactivity.google.com/product/gemini</a> (Gemini History).</li>
+        <li>Turn off the <strong>Chat content</strong> setting.</li>
+        <li>Check the separate setting for <strong>audio and Gemini Live recordings</strong>, and leave it off.</li>
+      </ol>
+      <p>Future chats aren't used to train Google's generative AI models, and you can keep your history.</p>
+      </div>
+      <h3>Then check</h3>
+      <ul>
+        <li><strong>Private mode:</strong> temporary chats aren't used for training, but Google keeps them for about two months. Turning History off works the same way.</li>
+        <li><strong>Human review:</strong> people review some chats. Reviewed chats can be kept for up to 3 years, <strong>even if you delete your history</strong>.</li>
+        <li><strong>Auto-delete:</strong> the default is 18 months. Change it to 3 months if you don't need old chats.</li>
+        <li><strong>Connected apps:</strong> disconnecting Gmail, Drive or another app doesn't delete what's already in your Gemini history.</li>
+      </ul>
+      <p class="sources">Sources: <a href="https://support.google.com/gemini/answer/13594961" rel="noopener">Gemini Apps Privacy Hub</a></p>
+      </section>
+
+      <section class="service" aria-labelledby="grok">
+      <div class="keep">
+      <h2 id="grok">Grok</h2>
+      <p class="plans">SpaceXSI (formerly xAI). Grok app, grok.com and Grok on X.</p>
+      <h3>Change this first</h3>
+      <ol>
+        <li><strong>App:</strong> Settings → Data Controls → turn off <strong>Improve the model</strong>.</li>
+        <li><strong>grok.com:</strong> Settings → Data → turn off <strong>Improve the Model</strong>.</li>
+        <li><strong>Grok on X:</strong> Settings → Privacy &amp; Safety → Data sharing and personalization → Grok &amp; Third-party Collaborators → turn off data sharing.</li>
+      </ol>
+      <p>X has its own setting. If you use Grok in both places, change both.</p>
+      </div>
+      <h3>Then check</h3>
+      <ul>
+        <li><strong>Private mode:</strong> Private Chat (the ghost icon) isn't used for training and is removed within 30 days.</li>
+        <li><strong>Sign in first:</strong> outside the EU and UK, there's no training opt-out when you're signed out.</li>
+        <li><strong>Personalization on X:</strong> turn off <strong>Grok Personalization</strong> on the same X page too.</li>
+        <li><strong>Your X posts:</strong> turning on <strong>Protect your posts</strong> keeps them from being used to train Grok. It also limits them to approved followers.</li>
+      </ul>
+      <p class="sources">Sources: <a href="https://x.ai/legal/faq" rel="noopener">Grok consumer FAQ</a> · <a href="https://help.x.com/en/using-x/about-grok" rel="noopener">Grok on X</a></p>
+      </section>
+
+      <section class="service" aria-labelledby="meta-ai">
+      <div class="keep">
+      <h2 id="meta-ai">Meta AI</h2>
+      <p class="plans">Meta AI app, WhatsApp, Instagram, Facebook and Messenger.</p>
+      <h3>Change this first</h3>
+      <ol>
+        <li><strong>In the US, there's no switch to turn off training.</strong> In the EU and UK, you can submit an objection to Meta.</li>
+        <li>Use <strong>Incognito chat</strong> for anything personal. In the Meta AI app, open the menu and tap <strong>Incognito chat</strong>. WhatsApp has it too.</li>
+        <li>Delete old chats: <strong>Settings → Data &amp; privacy → Manage your information → Delete all chats and media</strong>.</li>
+      </ol>
+      <p>Meta says it can't read Incognito chats and doesn't save them. Treat regular Meta AI chats as something Meta can use.</p>
+      </div>
+      <h3>Then check</h3>
+      <ul>
+        <li><strong>Ads:</strong> since December 16, 2025, regular chats with Meta AI can shape the ads and posts you see. Meta says it won't use topics such as health, religion or politics for ads.</li>
+        <li><strong>Linked accounts:</strong> Meta combines this across accounts in the same Accounts Center. Keep WhatsApp out of it if you don't want them linked.</li>
+        <li><strong>WhatsApp:</strong> your personal messages stay encrypted, but Meta can read messages that mention @Meta AI or are shared with it. Deleting that chat removes it from your device; removing Meta's copy is a separate step.</li>
+        <li><strong>Muse:</strong> Meta's separate AI agent does have a switch: <strong>Settings → Data controls → Help improve our AI models</strong>.</li>
+      </ul>
+      <p class="sources">Sources: <a href="https://www.meta.com/help/artificial-intelligence/1152563063682644/" rel="noopener">Incognito chat</a> · <a href="https://www.meta.com/help/artificial-intelligence/2457110494637611/" rel="noopener">Deleting chats</a> · <a href="https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/" rel="noopener">Ads</a> · <a href="https://faq.whatsapp.com/688464770796037/" rel="noopener">WhatsApp deletion</a> · <a href="https://www.engadget.com/2268598/how-to-stop-ai-companies-training-your-data/" rel="noopener">US opt-out (Engadget)</a></p>
+      </section>
+
+      <h2>Keep it current</h2>
+      <p>Recheck these settings every few months and after a major app update. For the most sensitive work, run a model on your own computer. <a href="https://dmd4life.tech/local-ai.html">Here's how I do that.</a></p>
+      <p class="fine-print">Settings were checked against the linked documentation on December 28, 2026, not tested in every app, plan or region. This is general information, not legal advice. Not affiliated with or endorsed by OpenAI, Anthropic, Microsoft, Google, SpaceXSI, X or Meta. You're welcome to share this guide with its date and web address intact. © 2026 DMD4Life Tech LLC.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-brand">
+      <svg class="shield" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><linearGradient id="fss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#b8b8b8"/><stop offset="1" stop-color="#7a7a7a"/></linearGradient><linearGradient id="fsm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9c9c9c"/></linearGradient><clipPath id="fsc"><path d="M16 3.6 27 7v8c0 6.6-4.6 11.2-11 13.6C9.6 26.2 5 21.6 5 15V7Z"/></clipPath></defs><path d="M16 1.5 29 5.5V15c0 7.8-5.6 13.2-13 15.8C8.6 28.2 3 22.8 3 15V5.5Z" fill="#141416" stroke="url(#fss)" stroke-width="2" stroke-linejoin="round"/><g clip-path="url(#fsc)"><path d="M4 23.5 11 14.8l2 2 3.6-7.6 4.6 6.6 1.6-1.3 5.6 9Z" fill="url(#fsm)"/><path d="M16.6 9.2 21.2 15.8l1.6-1.3 5.6 9H17.4l1.2-7.2Z" fill="#000" opacity=".28"/><path d="M5 25h22" stroke="#6b6b6b" stroke-width=".6" opacity=".7"/></g></svg>
+      <span class="verse" aria-label="Ephesians 6:16">Eph. 6:16</span>
+      <span class="sparkle-rule"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M6 0 7.3 4.7 12 6 7.3 7.3 6 12 4.7 7.3 0 6 4.7 4.7Z"/></svg></span>
+      <span class="wordmark">DMD<span class="four">4</span>LIFE</span>
+      <span class="tag">vCISO &amp; Cybersecurity Consulting</span>
+    </div>
+    <div class="wrap footer-row">
+      <p>© 2026 DMD4Life Tech LLC</p>
+      <p>No cookies, no analytics, no tracking. <a href="privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

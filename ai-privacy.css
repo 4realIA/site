@@ -1,0 +1,47 @@
+/* AI privacy guide: page extras and the print layout that becomes ai-privacy-guide.pdf */
+.guide ol { padding-left: 24px; margin: 0 0 16px; }
+.guide .plans { margin-top: -10px; }
+.guide .sources { font-size: 14px; }
+.guide .print-only, .guide .print-brand { display: none; }
+.guide li strong, .guide p strong { color: var(--text); }
+.callout {
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent-strong);
+  border-radius: var(--radius); padding: 24px; margin-top: 32px;
+}
+.guide .callout h2 { margin: 0 0 12px; }
+.callout p:last-child { margin-bottom: 0; }
+.table-scroll { overflow-x: auto; margin-bottom: 16px; }
+.guide table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.guide th, .guide td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.guide thead th { color: var(--accent); border-bottom: 2px solid var(--accent-strong); }
+.guide td { color: var(--muted); }
+
+@media print {
+  :root {
+    --bg: #fff; --surface: #faf8f2; --text: #141414; --muted: #333; --line: #dcd9d0; --accent: #7a5a14;
+    color-scheme: light;
+  }
+  .site-header, .site-footer, .skip, .guide .screen-only { display: none; }
+  .guide .print-only { display: block; }
+  .guide .print-brand { display: block; margin: 0 0 14px; font-weight: 800; font-size: 13pt; color: #141414; }
+  .print-brand span { color: #a07b2c; }
+  body { font-size: 11pt; line-height: 1.45; background: #fff; }
+  .section { padding: 0; }
+  .wrap, .prose { max-width: none; padding: 0; }
+  .prose h1 { font-size: 30pt; margin-bottom: 10px; }
+  .prose h2 { font-size: 20pt; margin: 20px 0 8px; }
+  .prose h3 { font-size: 11.5pt; margin: 12px 0 5px; }
+  .prose p { margin-bottom: 9px; }
+  .prose li { margin-bottom: 4px; }
+  .guide .plans { margin-top: -4px; }
+  .callout { padding: 14px 18px; margin-top: 14px; border-radius: 6px; }
+  .guide table { font-size: 10pt; min-width: 0; }
+  .guide th, .guide td { padding: 6px 8px; }
+  .table-scroll { overflow: visible; }
+  .guide .sources, .prose .fine-print { font-size: 10pt; }
+  .prose .fine-print { margin-top: 16px; }
+  h1, h2, h3 { break-after: avoid; }
+  li, tr, .callout, .keep, table { break-inside: avoid; }
+  .sources { break-before: avoid; }
+  p { orphans: 3; widows: 3; }
+}

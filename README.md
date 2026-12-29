@@ -12,6 +12,9 @@ Andy Anton's site, published by DMD4Life Tech LLC. Plain HTML and CSS, no build 
 - `taxpeek-privacy.html` – TaxPeek privacy policy; the App Store Privacy Policy URL
 - `lugnut.html` – Lugnut app page; its `#support` section is the App Store Support URL
 - `lugnut-privacy.html` – Lugnut privacy policy; the App Store Privacy Policy URL
+- `ai-privacy.html` – AI privacy guide for personal accounts; recheck the settings every few months and update both "Checked" dates
+- `ai-privacy.css` – extra styles for that page, including the print layout
+- `ai-privacy-guide.pdf` – the page printed to PDF (Letter, background graphics on); reprint it whenever the page changes
 - `contact.js` – turns every `.email-slot` into an email button (address assembled at runtime); `data-inbox="apps"` uses the app support address
 - `og.png` – the preview image LinkedIn and others show for links
 
