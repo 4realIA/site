@@ -32,7 +32,7 @@
   --silver: linear-gradient(180deg, #ffffff 0%, #d9d9d9 45%, #9a9a9a 100%);
   --shadow: 0 1px 2px rgba(20, 20, 20, .05), 0 4px 16px rgba(20, 20, 20, .06);
   --radius: 14px;
-  --max: 1080px;
+  --max: clamp(1080px, 84vw, 2000px); /* grows with the window; see "Larger screens" at the end */
   --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --serif: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
@@ -323,4 +323,41 @@ p { margin: 0 0 16px; }
 }
 @media (max-width: 340px) {
   .brand .wordmark { display: none; }
+}
+
+/* Larger screens: the page spreads out, while running text keeps a readable line length.
+   Phones, tablets and small laptops (under 1280px) are not affected. */
+@media screen and (min-width: 1280px) {
+  body { font-size: clamp(17px, 14px + .24vw, 20px); }
+  .lede { font-size: clamp(19px, 14px + .36vw, 23px); }
+  .hero h1 { max-width: 26ch; font-size: clamp(62px, 4vw, 96px); }
+  .hero-name { font-size: clamp(40px, 2.4vw, 56px); }
+  .eyebrow { font-size: clamp(19px, 1.2vw, 28px); }
+  h2 { font-size: clamp(42px, 2.4vw, 56px); }
+  .contact > p { max-width: 75ch; }
+  .prose { max-width: 46em; }
+
+  /* News: two columns of stories */
+  .prose.news { max-width: var(--max); }
+  .news > p { max-width: 75ch; }
+  .news .news-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; }
+
+  /* App pages: support questions in two columns, lined up with the sections above */
+  #support .prose { max-width: var(--max); columns: 2; column-gap: 56px; }
+  #support .prose h2 { column-span: all; margin-top: 0; }
+  #support .prose h3 { break-after: avoid; }
+  #support .prose h2 + h3 { margin-top: 0; } /* level with the second column */
+  #support .prose p { break-inside: avoid; }
+}
+
+@media screen and (min-width: 1600px) {
+  .cards { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card-wide { grid-column: auto; }
+  .card:last-child:nth-child(3n + 1) { grid-column: 1 / -1; } /* no lone card in the last row */
+
+  /* About: two columns of text beside the panel */
+  #about .two-col { grid-template-columns: 2fr 1fr; }
+  #about .two-col > div:first-child { columns: 2; column-gap: 56px; }
+  #about h2 { column-span: all; }
+  #about p { break-inside: avoid; }
 }
